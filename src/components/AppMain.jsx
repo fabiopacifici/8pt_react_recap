@@ -24,21 +24,21 @@ export default function AppMain({ title }) {
     setNewMovie(e.target.value)
   } */
 
-/* 
+
   function handleClick(index) {
     console.log('Clicked element', index);
 
-    console.log(list);
+    console.log(movies);
 
     // filter the list 
-    const filteredMovies = list.filter((_, i) => i !== index)
+    const filteredMovies = movies.filter((_, i) => i !== index)
 
     console.log(filteredMovies);
 
     // invoke the setMovies to update the list 
     setMovies(filteredMovies)
   }
- */
+
 
 
   return (
@@ -51,7 +51,7 @@ export default function AppMain({ title }) {
         </form>
       </div>
 
-      <WatchList list={movies} setMovies={setMovies} />
+      <WatchList list={movies} onTrashClick={handleClick} />
     </main>
   )
 }
