@@ -1,7 +1,4 @@
-
-
 export default function WatchList({ list, onTrashClick }){
-
 
   return (
     <ul>

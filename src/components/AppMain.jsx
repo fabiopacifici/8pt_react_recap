@@ -1,15 +1,9 @@
 import { useState } from "react"
 import WatchList from "./WatchList"
-const list = [
-  'Starwars',
-  'Avatar',
-  'Inception',
-  'Interstellar',
-  'The Dark Knight'
-]
 
-export default function AppMain({ title }) {
-  const [movies, setMovies] = useState(list)
+
+export default function AppMain({ title, movies, setMovies }) {
+
   const [newMovie, setNewMovie] = useState('')
 
   function handleSubmit(e) {
@@ -38,7 +32,6 @@ export default function AppMain({ title }) {
     // invoke the setMovies to update the list 
     setMovies(filteredMovies)
   }
-
 
 
   return (
