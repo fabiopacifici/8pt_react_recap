@@ -1,0 +1,76 @@
+*
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body
+{
+  background-color: black;
+  color: whitesmoke;
+}
+
+input
+{
+  padding: 0.5rem;
+  background-color: #222;
+  border: none;
+  color: gray;
+}
+
+header
+{
+  background-color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+
+  .logo
+  {
+    color: rgb(236, 236, 236);
+    text-transform: uppercase;
+    font-family: 'Courier New', Courier, monospace;
+  }
+
+
+  button
+  {
+    padding: 0.5rem 1rem;
+    background-color: #555;
+    border: none;
+    color: white;
+    cursor: pointer;
+  }
+}
+
+main
+{
+  max-width: 900px;
+  margin: 2rem auto;
+
+  .flex
+  {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  ul
+  {
+    margin-top: 2rem;
+    list-style: none;
+    line-height: 1.75rem;
+
+    li
+    {
+      padding: 1rem;
+      margin-bottom: .5rem;
+      border-bottom: 1px solid #444;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+  }
+}
